@@ -97,7 +97,7 @@ npm run capture   # docs/hero.png 와 docs/frames 를 다시 찍습니다
 
 예시 음원은 `npm run generate:demos`로 다시 만들 수 있습니다. 학교종, 나비야, 다장조 음계를 사인파로 그린 WAV입니다. `docs/demo.gif`는 캡처한 프레임을 ffmpeg로 이어 붙인 것입니다.
 
-GitHub Actions가 테스트와 브라우저 검사를 통과하면 `main`을 [GitHub Pages](https://lewis1106king.github.io/whistle-to-score/)에 올립니다. Vite `base`는 `/whistle-to-score/` 입니다.
+`main`에 올리면 테스트 워크플로와 Pages 워크플로가 따로 돕니다. 배포는 빌드한 `dist`를 올린 뒤 다음 잡에서 Pages로 보냅니다. 주소는 [https://lewis1106king.github.io/whistle-to-score/](https://lewis1106king.github.io/whistle-to-score/) 이고, Vite `base`는 `/whistle-to-score/` 입니다.
 
 ## 크레딧
 
