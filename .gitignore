@@ -1,0 +1,9 @@
+node_modules
+dist
+test-results
+playwright-report
+docs/frames
+blob-report
+.DS_Store
+*.log
+.vite
